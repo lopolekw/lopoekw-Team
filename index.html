@@ -1,1 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lopolekw | Набор администрации</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #100d18;
+  color: white;
+}
+header {
+  padding: 25px 16px;
+  text-align: center;
+  background: linear-gradient(135deg,#25163c,#56318a);
+}
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #d7b6ff;
+}
+header p { color: #d6c6e8; }
+main {
+  max-width: 650px;
+  margin: 35px auto;
+  padding: 0 16px;
+}
+.card {
+  background: #1c1728;
+  border: 1px solid #493267;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 10px 35px #0005;
+}
+h1 { color: #d5b3ff; }
+h2 { font-size: 19px; }
+.description {
+  color: #c5b9d3;
+  line-height: 1.6;
+}
+label {
+  display: block;
+  margin: 17px 0 7px;
+  color: #e2d3f5;
+  font-weight: bold;
+}
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #594477;
+  border-radius: 9px;
+  background: #120f1b;
+  color: white;
+  font-size: 15px;
+}
+textarea { min-height: 110px; resize: vertical; }
+input:focus, select:focus, textarea:focus {
+  outline: 2px solid #a979e6;
+}
+button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#7041aa,#a66be0);
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { opacity: .9; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #9486a5;
+  font-size: 13px;
+}
+.small { color: #a99ab9; font-size: 13px; }
+</style>
+</head>
+<body>
 
+<header>
+  <div class="logo">LOPOLEKW</div>
+  <p>Официальный набор администрации</p>
+</header>
+
+<main>
+<div class="card">
+  <h1>Набор в администрацию</h1>
+  <p class="description">
+    Хочешь стать частью команды Lopolekw?
+    Заполни анкету и расскажи немного о себе.
+    Мы рассмотрим твою заявку!
+  </p>
+
+  <h2>Заполнение анкеты</h2>
+
+  <form action="https://formsubmit.co/lopolekw.support@gmail.com"
+        method="POST">
+
+    <input type="hidden" name="_subject"
+           value="Новая заявка в администрацию Lopolekw">
+    <input type="hidden" name="_template" value="table">
+    <input type="text" name="_honey" style="display:none">
+
+    <label>Твой игровой ник *</label>
+    <input type="text" name="Игровой ник"
+           placeholder="Например, Player123" required>
+
+    <label>Telegram Username *</label>
+    <input type="text" name="Telegram"
+           placeholder="@username" pattern="@?[A-Za-z0-9_]{5,32}"
+           required>
+    <p class="small">Обязательно укажи свой Telegram для связи.</p>
+
+    <label>Возраст *</label>
+    <input type="number" name="Возраст"
+           min="10" max="99" placeholder="Твой возраст" required>
+
+    <label>Желаемая должность *</label>
+    <select name="Должность" required>
+      <option value="">Выбери должность</option>
+      <option>Модератор</option>
+      <option>Хелпер</option>
+      <option>Администратор</option>
+      <option>Строитель</option>
+      <option>Ивентер</option>
+    </select>
+
+    <label>Средний онлайн в день *</label>
+    <input type="text" name="Онлайн"
+           placeholder="Например, 3-5 часов" required>
+
+    <label>Опыт администрирования *</label>
+    <textarea name="Опыт"
+      placeholder="Расскажи о своём опыте..." required></textarea>
+
+    <label>Почему мы должны выбрать тебя? *</label>
+    <textarea name="О себе"
+      placeholder="Расскажи немного о себе и своих качествах..."
+      required></textarea>
+
+    <button type="submit">ОТПРАВИТЬ ЗАЯВКУ</button>
+  </form>
+</div>
+</main>
+
+<footer>
+  © 2026 Lopolekw | Minecraft Server
+</footer>
+
+</body>
+</html>
